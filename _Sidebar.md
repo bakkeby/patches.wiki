@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li>dwm
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>floatpos</li>
+      <li>flextile-deluxe</li>
     </ul>
 </li>
 </ul>
