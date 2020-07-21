@@ -91,7 +91,9 @@ This adds control over where on the bar a module is placed.
     * in practice this aligns the module on the left (default)
 
 **widthfunc** - the function that reports on the width this module requires on the bar
+
 **drawfunc** - the function that actually draws stuff on the bar
+
 **clickfunc** - the function that handles the button clicks
 
 While you may not normally want to mess with these, it may be interesting to swap out the click function if you were to use the [statuscmd](https://dwm.suckless.org/patches/statuscmd/) patch for example.
