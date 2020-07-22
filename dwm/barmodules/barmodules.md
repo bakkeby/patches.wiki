@@ -45,9 +45,9 @@ When the bar is drawn these rules are followed in order. This means that it woul
 The bar is then drawn up like this according to the above rules.
 
 ```
-+--------------------------------------------------------------------------------+
-| 1 2 3 4 5 6 7 8 9 =[] | st                                               | dwm |
-+--------------------------------------------------------------------------------+
++---------------------------------------------------------------------------------------------------------+
+| 1 2 3 4 5 6 7 8 9 []= | st                                                                        | dwm |
++---------------------------------------------------------------------------------------------------------+
 ```
 
 When the user clicks on the bar the position and width of each module is already known, and the click position _relative_ to the module start position is forwarded to the click function of the respective module.
