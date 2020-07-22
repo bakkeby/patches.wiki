@@ -56,7 +56,7 @@ In effect this means that each module is isolated and only needs to be concerned
 
 ## The bar rules
 
-**monitor** - specifies on which monitor the module is to be displayed
+**monitor** (_filter_) - specifies on which monitor the module is to be displayed
 
 * `-1` - show on all monitors
 * `'A'` - show on _active_ monitor, e.g. like how the status follows the mouse cursor in stock dwm
@@ -64,7 +64,7 @@ In effect this means that each module is isolated and only needs to be concerned
 
 Note that by only using specific monitor indexes one can control whether or not a bar exists for a given monitor. For example only having rules that specify monitor `0` would result in no bar existing for a second monitor.
 
-**bar** - specifies the bar index on which the bar module is to be displayed
+**bar** (_filter_) - specifies the bar index on which the bar module is to be displayed
 
 Multiple bars are supported, but is limited to two bars for the time being. In practice this is a replacement for the [extrabar](https://dwm.suckless.org/patches/extrabar/) and [dualstatus](https://dwm.suckless.org/patches/dualstatus/) except for the splitting of the status.
 
@@ -96,7 +96,7 @@ This adds control over where on the bar a module is placed.
 
 **clickfunc** - the function that handles the button clicks
 
-While you may not normally want to mess with these, it may be interesting to swap out the click function if you were to use the [statuscmd](https://dwm.suckless.org/patches/statuscmd/) patch for example.
+While you may not normally want to mess with these it may be interesting to swap out the click function if you happen to use the [statuscmd](https://dwm.suckless.org/patches/statuscmd/) patch for example.
 
 **name** - this is merely a visual clue for the reader and has no effect
 
