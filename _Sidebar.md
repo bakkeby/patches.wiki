@@ -5,6 +5,7 @@
       <li><a href="dragmfact">dragmfact</a></li>
       <li><a href="dragcfact">dragcfact</a></li>
       <li><a href="fakefullscreenclient">fakefullscreenclient</a></li>
+      <li><a href="flextile-deluxe">flextile-deluxe</a></li>
       <li><a href="floatpos">floatpos</a></li>
       <li><a href="losefullscreen">losefullscreen</a></li>
       <li><a href="monitorrules">monitorrules</a></li>
