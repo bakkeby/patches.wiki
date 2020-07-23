@@ -16,7 +16,7 @@ default layouts per tag, per monitor.
 
 Default example rules are as follows:
 
-```
+```c
 static const MonitorRule monrules[] = {
 	/* monitor  tag  layout  mfact  nmaster  showbar  topbar */
 	{  1,       -1,  2,      -1,    -1,      -1,      -1     }, // use a different layout for the second monitor
