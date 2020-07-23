@@ -9,7 +9,7 @@
       <li><a href="losefullscreen">losefullscreen</a></li>
       <li><a href="monitorrules">monitorrules</a></li>
       <li><a href="resizepoint">resizepoint</a></li>
-      <li><a href="sendmon_keepfocus">sendmon keepfocus</a></li>
+      <li><a href="sendmon keepfocus">sendmon keepfocus</a></li>
       <li><a href="shiftviewclients">shiftviewclients</a></li>
       <li><a href="switchtag">switchtag</a></li>
       <li><a href="tagallmon">tagallmon</a></li>
