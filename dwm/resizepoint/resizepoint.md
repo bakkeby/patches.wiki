@@ -17,5 +17,7 @@ to any of the corners.
 (* both the built-in functionality and the resizecorners patch respect resize hints, which can
    cause a jagged feel when resizing terminals)
 
+![resizepoint.gif](dwm/resizepoint/resizepoint.gif)
+
 ## Download
 * [dwm-resizepoint-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-resizepoint-6.2.diff)
