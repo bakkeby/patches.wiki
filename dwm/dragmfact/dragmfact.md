@@ -23,5 +23,7 @@ This version of the dragmfact patch improves on all of the above.
 * mouse cursor changes icon depending on whether it is a vertical or horizontal split
 * it is a separate function, so should not conflict with other patches
 
+![dragmfact.gif](dwm/dragmfact/dragmfact.gif)
+
 ## Download
 * [dwm-dragmfact-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-dragmfact-6.2.diff)
