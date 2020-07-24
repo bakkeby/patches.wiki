@@ -14,5 +14,7 @@ and dragging with the mouse.
 * mouse cursor changes icon when resizing clients
 * the patch is implemented as a separate function and should not conflict with other patches
 
+![dragcfact.gif](dwm/dragcfact/dragcfact.gif)
+
 ## Download
 * [dwm-cfacts-dragcfact-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.2.diff)
