@@ -12,6 +12,7 @@
       <li><a href="resizepoint">resizepoint</a></li>
       <li><a href="sendmon keepfocus">sendmon keepfocus</a></li>
       <li><a href="shiftviewclients">shiftviewclients</a></li>
+      <li><a href="steam">steam</a></li>
       <li><a href="switchtag">switchtag</a></li>
       <li><a href="tagallmon">tagallmon</a></li>
       <li><a href="tagmonfixfs">tagmonfixfs</a></li>
