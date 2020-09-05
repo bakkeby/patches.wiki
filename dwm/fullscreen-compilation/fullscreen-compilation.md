@@ -24,3 +24,7 @@ This incorporates, and expands on, the following patches:
 
 ## Download
 * [dwm-fullscreen-compilation-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-6.2.diff)
+
+### Complementary patches
+* [dwm-fullscreen-compilation-tagallmon-6.2.diff](dwm/dwm-fullscreen-compilation-tagallmon-6.2.diff)
+* [dwm-fullscreen-compilation-tagswapmon-6.2.diff](dwm/dwm-fullscreen-compilation-tagswapmon-6.2.diff)
