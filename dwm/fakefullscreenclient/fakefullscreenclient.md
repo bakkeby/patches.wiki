@@ -12,5 +12,8 @@ where fake fullscreen can be enabled for certain clients depending on client rul
 This version allows you to toggle / enable fake fullscreen on a per-client basis using keyboard
 shortcuts.
 
+## Also see
+* [fullscreen-compilation](https://github.com/bakkeby/patches/wiki/fullscreen-compilation)
+
 ## Download
 * [dwm-fakefullscreenclient-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fakefullscreenclient-6.2.diff)

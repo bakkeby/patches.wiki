@@ -11,5 +11,8 @@ aims to avoid this by disallowing another client to be focused while a fullscree
 
 This patch ensures that clients lose fullscreen if they lose focus.
 
+## Also see
+* [fullscreen-compilation](https://github.com/bakkeby/patches/wiki/fullscreen-compilation)
+
 ## Download
 * [dwm-losefullscreen-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-losefullscreen-6.2.diff)

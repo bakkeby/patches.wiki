@@ -17,7 +17,7 @@ The default keybindings are:
    - `MOD+Shift+f` to make a window fake fullscreen
 
 This incorporates, and expands on, the following patches:
-   - [fakefullscreenclient](https://github.com/bakkeby/patches/wiki/fakefullscreenclient0)
+   - [fakefullscreenclient](https://github.com/bakkeby/patches/wiki/fakefullscreenclient)
    - [togglefullscreen](https://github.com/bakkeby/patches/wiki/togglefullscreen) (a.k.a. actualfullscreen)
    - [tagmonfixfs](https://github.com/bakkeby/patches/wiki/tagmonfixfs)
    - [losefullscreen](https://github.com/bakkeby/patches/wiki/losefullscreen)

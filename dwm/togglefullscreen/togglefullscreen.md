@@ -16,5 +16,8 @@ One thing to note is that some applications have special fullscreen modes that c
 activated through the client window, e.g. browser fullscreen which removes toolbars and decorations
 or distraction free modes in various editors.
 
+## Also see
+* [fullscreen-compilation](https://github.com/bakkeby/patches/wiki/fullscreen-compilation)
+
 ## Download
 * [togglefullscreen](https://github.com/bakkeby/patches/blob/master/dwm/dwm-togglefullscreen-6.2.diff)
