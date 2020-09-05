@@ -13,8 +13,8 @@ This aims to provide a comprehensive fullscreen solution with the following feat
    - allow seamless transition between the two fullscreen modes
 
 The default keybindings are:
-   - MOD+f to make a window fullscreen
-   - MOD+Shift+f to make a window fake fullscreen
+   - `MOD+f` to make a window fullscreen
+   - `MOD+Shift+f` to make a window fake fullscreen
 
 This incorporates, and expands on, the following patches:
    - [fakefullscreenclient](https://github.com/bakkeby/patches/wiki/fakefullscreenclient0)
