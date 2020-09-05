@@ -7,6 +7,7 @@
       <li><a href="fakefullscreenclient">fakefullscreenclient</a></li>
       <li><a href="flextile-deluxe">flextile-deluxe</a></li>
       <li><a href="floatpos">floatpos</a></li>
+      <li><a href="fullscreen-compilation">fullscreen-compilation</a></li>
       <li><a href="losefullscreen">losefullscreen</a></li>
       <li><a href="monitorrules">monitorrules</a></li>
       <li><a href="resizepoint">resizepoint</a></li>
