@@ -28,3 +28,5 @@ This incorporates, and expands on, the following patches:
 ### Complementary patches
 * [dwm-fullscreen-compilation-tagallmon-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-tagallmon-6.2.diff)
 * [dwm-fullscreen-compilation-tagswapmon-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-tagswapmon-6.2.diff)
+* [dwm-fullscreen-compilation-noborder-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-noborder-6.2.diff)
+* [dwm-fullscreen-compilation-rule-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-rule-6.2.diff)
