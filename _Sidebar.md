@@ -18,6 +18,7 @@
       <li><a href="steam">steam</a></li>
       <li><a href="switchtag">switchtag</a></li>
       <li><a href="tagallmon">tagallmon</a></li>
+      <li><a href="tagicons">tagicons</a></li>
       <li><a href="tagmonfixfs">tagmonfixfs</a></li>
       <li><a href="tagswapmon">tagswapmon</a></li>
       <li><a href="togglefullscreen">togglefullscreen</a></li>
