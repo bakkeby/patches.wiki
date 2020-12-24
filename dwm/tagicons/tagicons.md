@@ -137,7 +137,7 @@ static char *tagicons[][NUMTAGS] = {
 };
 ```
 
-If a client exists on tag 3 then `<3>` will be shown as per the occupied tags feature.
+If a client exists on tag 3 then "<3>" will be shown as per the occupied tags feature.
 
 This brings us to an exception; vacant tags.
 
@@ -159,7 +159,7 @@ static char *tagicons[][NUMTAGS] = {
 };
 ```
 
-Here all tags are hidden by default, but show `1`, `2`, etc. when selected unless they have clients
+Here all tags are hidden by default, but show "1", "2", etc. when selected unless they have clients
 on them.
 
 ### Alternative tags
