@@ -17,8 +17,7 @@ Let's have a look at some of the features that makes this version stand out from
   screen
 * toggling multiple scratchpads on another monitor moves the scratchpads across with positions
   relative to the aspect ratio of the two monitors
-* toggling multiple windows where windows reside on separate monitors, then they toggle where in
-  place
+* toggling multiple scratchpads where windows reside on separate monitors leaves scratchpads in place
 * scratchpads have a separate color scheme
 
 It should be noted that this patch does not control or influence the position of floating
