@@ -32,7 +32,7 @@ The renamedscratchpads-noscheme variant is the same patch just without the custo
 scratchpads.
 
 The renamedscratchpads-static variant of this patch is a simplified version that just toggles the
-scratchpads in-place where they are positioned.
+scratchpads in-place wherever they are positioned.
 
 
 ## Download
