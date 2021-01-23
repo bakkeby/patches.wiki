@@ -23,12 +23,12 @@ The options and what they do can be summarised as:
 * 2 - mouse pointer warps to window center
 
 So if the value of 0 is used as the argument then the client underneath the mouse cursor is the
-one being replaced.
+one which will be adjacent to the selected client.
 
 If the value of 1 is used then the client underneath the **center** of the selected client will
-be replaced. This generally has a good feel to it and works well, but has a minor caveat where if
-the client is very large then you may not be able to position it as freely because the mouse cursor
-can't go past the monitor edge.
+be the adjacent one. This generally has a good feel to it and works well, but has a minor caveat
+where if the client is very large then you may not be able to position it as freely because the
+mouse cursor can't go past the monitor edge.
 
 If the value of 2 is used then the cursor is warped to the client center making it a combination of
 the other two alternatives. In practice though the the client warps to the cursor's position when
