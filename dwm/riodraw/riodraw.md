@@ -10,7 +10,9 @@ window.
 
 As the riodraw shares a lot of the same code as the
 [swallow](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-6.2.diff) patch this comes
-in a few variants - standalone, on top of swallow, or full patch including both riodraw and swallow.
+in a few variants - standalone, on top of swallow, full patch including both riodraw and swallow,
+and one that does no PID matching (i.e. the next window managed is assumed to be the one that was
+spawned via riospawn).
 
 One room for improvement would be if one could pass the starting point for slop via command line
 arguments (as in the first click) - that way one could have a more seamless integration for button
@@ -53,3 +55,4 @@ Resizing clients:
 * [dwm-swallow-riodraw-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.2.diff)
 * [dwm-swallow-riodraw-6.2_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.2_full.diff)
 * [dwm-riodraw-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-6.2.diff)
+* [dwm-riodraw-nopidmatching-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-nopidmatching-6.2.diff)
