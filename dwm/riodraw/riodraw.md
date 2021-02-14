@@ -25,6 +25,7 @@ cursor for a fraction of a second on the first mouse click before you start drag
 static const char slopspawnstyle[]  = "-t 0 -c 0.92,0.85,0.69,0.3 -o"; /* do NOT define -f (format) here */
 static const char slopresizestyle[] = "-t 0 -c 0.92,0.85,0.69,0.3"; /* do NOT define -f (format) here */
 static const int riodraw_borders    = 0; /* 0 or 1, indicates whether the area drawn using slop includes the window borders */
+static const int riodraw_matchpid   = 1; /* 0 or 1, indicates whether to match the PID of the client that was spawned with riospawn */
 ```
 
 The `slopspawnstyle` and `slopresizestyle` options allow you to use a different slop style when
@@ -33,6 +34,10 @@ spawning and resizing clients. See `slop --help` for details.
 The `riodraw_borders` option controls whether the drawn area represents the actual window size or
 the window size including the borders. This may not make much of a difference when the borders are
 thin, but it gives a different feel if thicker window borders are used.
+
+The `riodraw_matchpid` option controls whether or not to try to match the PID of the rio spawned
+window. If this is set to 0 then simply the next window being managed is assumed to be the rio
+spawned window.
 
 ## Showcase
 
