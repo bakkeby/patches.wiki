@@ -37,9 +37,11 @@ thin, but it gives a different feel if thicker window borders are used.
 ## Showcase
 
 Spawning clients:
+
 ![riospawn.gif](dwm/riodraw/riospawn.gif)
 
 Resizing clients:
+
 ![rioresize.gif](dwm/riodraw/rioresize.gif)
 
 ## Download
