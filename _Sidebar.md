@@ -15,6 +15,7 @@
       <li><a href="placemouse">placemouse</a></li>
       <li><a href="renamedscratchpads">renamedscratchpads</a></li>
       <li><a href="resizepoint">resizepoint</a></li>
+      <li><a href="riodraw">riodraw</a></li>
       <li><a href="sendmon keepfocus">sendmon keepfocus</a></li>
       <li><a href="shiftviewclients">shiftviewclients</a></li>
       <li><a href="steam">steam</a></li>
