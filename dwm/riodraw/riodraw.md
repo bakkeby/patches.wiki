@@ -53,6 +53,25 @@ whole process will feel a bit snappier as the application has time to initialise
 while the selection is made. One side effect of this is that if the selection is cancelled the
 application has to be killed behind the scenes when the mapping request comes through.
 
+Note that if you have a need to use both ways of spawning clients then consider splitting the
+riodraw function into two separate functions and getting rid of the configuration item, e.g.
+
+```c
+void
+riospawnasync(const Arg *arg)
+{
+	riopid = spawncmd(arg);
+	riodraw(NULL, slopspawnstyle);
+}
+
+void
+riospawn(const Arg *arg)
+{
+	if (riodraw(NULL, slopspawnstyle))
+		riopid = spawncmd(arg);
+}
+```
+
 ## Showcase
 
 Spawning clients:
