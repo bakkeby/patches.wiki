@@ -28,6 +28,8 @@ static const char slopspawnstyle[]  = "-t 0 -c 0.92,0.85,0.69,0.3 -o"; /* do NOT
 static const char slopresizestyle[] = "-t 0 -c 0.92,0.85,0.69,0.3"; /* do NOT define -f (format) here */
 static const int riodraw_borders    = 0; /* 0 or 1, indicates whether the area drawn using slop includes the window borders */
 static const int riodraw_matchpid   = 1; /* 0 or 1, indicates whether to match the PID of the client that was spawned with riospawn */
+static const int riodraw_spawnasync = 0; /* 0 means that the application is only spawned after a successful selection while
+                                          * 1 means that the application is being initialised in the background while the selection is made */
 ```
 
 The `slopspawnstyle` and `slopresizestyle` options allow you to use a different slop style when
@@ -40,6 +42,16 @@ thin, but it gives a different feel if thicker window borders are used.
 The `riodraw_matchpid` option controls whether or not to try to match the PID of the rio spawned
 window. If this is set to 0 then simply the next window being managed is assumed to be the rio
 spawned window.
+
+If `riodraw_spawnasync` is set to 0 then the client is only spawned following a successful
+selection. This means that if you happen to cancel the selection (or make a very small selection)
+then the spawn command is never executed.
+
+If `riodraw_spawnasync` is set to 1 then the spawn command is executed first and the slop selection
+is made after that. The benefit of this is that if the application takes a while to start then the
+whole process will feel a bit snappier as the application has time to initialise in the background
+while the selection is made. One side effect of this is that if the selection is cancelled the
+application has to be killed behind the scenes when the mapping request comes through.
 
 ## Showcase
 
