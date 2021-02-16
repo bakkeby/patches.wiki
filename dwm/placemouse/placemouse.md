@@ -10,11 +10,11 @@ This patch allow the user to change the position of a client in the stack by usi
 The patch comes with a few options that has to do with how and when the selected client takes
 the place of the client beneath it.
 
-These are in form of integers that are passed as the argument value to the `placemouse` function
+These are in form of integers that are passed as the argument value to the `moveorplace` function
 and in the following example the value of 1 is passed:
 
 ```c
-	{ ClkClientWin,         MODKEY|ControlMask,    Button1,    placemouse,     {.i = 1} },
+	{ ClkClientWin,         MODKEY,                Button1,    moveorplace,    {.i = 1} },
 ```
 
 The options and what they do can be summarised as:
@@ -35,6 +35,12 @@ the other two alternatives. In practice though the the client warps to the curso
 it snaps out of the tiled position.
 
 Experiment with the three to work out what works best for you.
+
+The `moveorplace` function simply forwards the action to `movemouse` or `placemouse` depending on
+the floating state of the client. Arguably it makes moving clients around more intuitive and as
+such it replaces the `movemouse` key binding in the patch. If you prefer to retain the feature of
+moving a tiled client into a floating position then you can set up separate key bindings for
+`movemouse` and `placemouse`.
 
 ## Determining whether to attach above or below a given client
 
