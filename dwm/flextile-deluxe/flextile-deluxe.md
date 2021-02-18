@@ -42,6 +42,7 @@ expands on flextile threefold.
     * gappless grid
     * horizontal grid
     * fibonacci (dwindle / spiral)
+    * tatami mats
 * all arrangements have gaps support
 * all arrangements have cfacts support
 * pertag integration
@@ -58,19 +59,19 @@ The default example layouts set up with this patch are as follows:
 
 ```c
 static const Layout layouts[] = {
-	/* symbol     arrange function, { nmaster, nstack, layout, master axis, stack axis, secondary stack axis, symbolfunc } */
+	/* symbol     arrange function, { nmaster, nstack, layout, master axis, stack axis, secondary stack axis } */
 	{ "[]=",      flextile,         { -1, -1, SPLIT_VERTICAL, TOP_TO_BOTTOM, TOP_TO_BOTTOM, 0, NULL } }, // default tile layout
 	{ "><>",      NULL,             {0} },    /* no layout function means floating behavior */
-	{ "[M]",      flextile,         { -1, -1, NO_SPLIT, MONOCLE, 0, 0, NULL } }, // monocle
+	{ "[M]",      flextile,         { -1, -1, NO_SPLIT, MONOCLE, MONOCLE, 0, NULL } }, // monocle
 	{ "|||",      flextile,         { -1, -1, SPLIT_VERTICAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, 0, NULL } }, // columns (col) layout
 	{ ">M>",      flextile,         { -1, -1, FLOATING_MASTER, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL } }, // floating master
 	{ "[D]",      flextile,         { -1, -1, SPLIT_VERTICAL, TOP_TO_BOTTOM, MONOCLE, 0, NULL } }, // deck
 	{ "TTT",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, LEFT_TO_RIGHT, 0, NULL } }, // bstack
 	{ "===",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, 0, NULL } }, // bstackhoriz
 	{ "|M|",      flextile,         { -1, -1, SPLIT_HORIZONTAL, LEFT_TO_RIGHT, TOP_TO_BOTTOM, 0, monoclesymbols } }, // centeredmaster
-	{ ":::",      flextile,         { -1, -1, NO_SPLIT, GAPPLESSGRID, 0, 0, NULL } }, // gappless grid
-	{ "[\\]",     flextile,         { -1, -1, NO_SPLIT, DWINDLE, 0, 0, NULL } }, // fibonacci dwindle
-	{ "(@)",      flextile,         { -1, -1, NO_SPLIT, SPIRAL, 0, 0, NULL } }, // fibonacci spiral
+	{ ":::",      flextile,         { -1, -1, NO_SPLIT, GAPPLESSGRID, GAPPLESSGRID, 0, NULL } }, // gappless grid
+	{ "[\\]",     flextile,         { -1, -1, NO_SPLIT, DWINDLE, DWINDLE, 0, NULL } }, // fibonacci dwindle
+	{ "(@)",      flextile,         { -1, -1, NO_SPLIT, SPIRAL, SPIRAL, 0, NULL } }, // fibonacci spiral
 };
 ```
 
@@ -148,6 +149,7 @@ These simulate the corresponding individual patches of
    * `HORIZGRID` - clients are arranged as per the [horizgrid](https://dwm.suckless.org/patches/horizgrid/) layout (i.e. max two rows)
    * `DWINDLE` - clients are arranged as per the [fibonacci](https://dwm.suckless.org/patches/fibonacci/) dwindle layout
    * `SPIRAL` - clients are arranged as per the [fibonacci](https://dwm.suckless.org/patches/fibonacci/) spiral layout
+   * `TATAMI` - clients are arranged as per the [tatami](https://dwm.suckless.org/patches/tatami/) mats layout
 
 **symbolfunc** - allows for the handling of the layout symbol to be handed over to a dedicated function
    * this is only meant for special cases such as the layout symbol including the count of clients
@@ -218,6 +220,7 @@ enum {
 	GRIDMODE,          // clients are arranged in a grid
 	HORIZGRID,         // clients are arranged in a horizontal grid
 	DWINDLE,           // clients are arranged in fibonacci dwindle mode
+	SPIRAL,            // clients are arranged in fibonacci spiral mode
 	SPIRAL,            // clients are arranged in fibonacci spiral mode
 	AXIS_LAST,
 };
