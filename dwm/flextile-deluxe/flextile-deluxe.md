@@ -221,7 +221,7 @@ enum {
 	HORIZGRID,         // clients are arranged in a horizontal grid
 	DWINDLE,           // clients are arranged in fibonacci dwindle mode
 	SPIRAL,            // clients are arranged in fibonacci spiral mode
-	SPIRAL,            // clients are arranged in fibonacci spiral mode
+	TATAMI,            // clients are arranged as tatami mats
 	AXIS_LAST,
 };
 ```
