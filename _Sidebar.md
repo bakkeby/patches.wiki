@@ -1,5 +1,6 @@
 <ul>
-  <li>dwm
+  <li>
+    dwm
     <ul>
       <li><a href="barmodules">barmodules</a></li>
       <li><a href="dragmfact">dragmfact</a></li>
@@ -27,6 +28,14 @@
       <li><a href="tagswapmon">tagswapmon</a></li>
       <li><a href="togglefullscreen">togglefullscreen</a></li>
       <li><a href="windowrolerule">windowrolerule</a></li>
+    </ul>
+  dmenu
+    <ul>
+      <li><a href="alpha">alpha</a></li>
+    </ul>
+  st
+    <ul>
+      <li><a href="defaultcursor">default cursor</a></li>
     </ul>
 </li>
 </ul>
