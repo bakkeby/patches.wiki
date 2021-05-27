@@ -27,6 +27,8 @@ An example would be `"50% 50% 800W 800H"`, indicating to center the client on bo
 * `a` - absolute position relative to the client's current position
 * `X` - position relative to monitor
 * `x` - position relative to client
+* `m` - position relative to mouse cursor
+* `M` - as above
 * `%` - specifies the client's mid-point in percentage relative to the window area height / width
 * `S` - the client's current x / y position is fixed (sticky)
     * if value is -1 then width / height indicators determines the size of the client
@@ -227,7 +229,8 @@ This does exactly the same as example 6, by using explicit positions on a 3x3 gr
 { "e17",      NULL,       NULL,       0,            1,           "-1x -1y 800W 100%",     -1 },
 { "e18",      NULL,       NULL,       0,            1,           "100% -1y 800W 100%",    -1 },
 { "e19",      NULL,       NULL,       0,            1,           "50% 50% 50% 50%",       -1 },
-{ "e20",      NULL,       NULL,       0,            1,           NULL,                    -1 },
+{ "e20",      NULL,       NULL,       0,            1,           "0m 0m 800W 600H",       -1 },
+{ "e21",      NULL,       NULL,       0,            1,           NULL,                    -1 },
 ```
 
 The above example rules are meant for testing purposes and can be triggered by running, e.g. `st -c e4`.
