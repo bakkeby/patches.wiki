@@ -28,6 +28,7 @@
       <li><a href="tagmonfixfs">tagmonfixfs</a></li>
       <li><a href="tagswapmon">tagswapmon</a></li>
       <li><a href="togglefullscreen">togglefullscreen</a></li>
+      <li><a href="togglelayout">togglelayout</a></li>
       <li><a href="windowrolerule">windowrolerule</a></li>
     </ul>
   dmenu
