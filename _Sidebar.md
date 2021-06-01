@@ -14,6 +14,7 @@
       <li><a href="losefullscreen">losefullscreen</a></li>
       <li><a href="monitorrules">monitorrules</a></li>
       <li><a href="netclientliststacking">netclientliststacking</a></li>
+      <li><a href="placedir">placedir</a></li>
       <li><a href="placemouse">placemouse</a></li>
       <li><a href="renamedscratchpads">renamedscratchpads</a></li>
       <li><a href="resizepoint">resizepoint</a></li>
