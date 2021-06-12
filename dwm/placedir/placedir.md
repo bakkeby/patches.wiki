@@ -7,6 +7,8 @@ move a client in a given direction rather than just up and down the client stack
 This patch adds directional focus by calculating the best suitable candidate based on the position
 and size of all visible clients.
 
+![placedir.gif](dwm/placedir/placedir.gif)
+
 ## Features
 * move a client in any direction (up, down, left, right)
 * wraps around within the same monitor (as opposed to moving a window to an adjacent monitor)
