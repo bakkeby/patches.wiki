@@ -8,6 +8,10 @@ client on the immediate right of the currently focused client.
 This patch adds directional focus by calculating the best suitable candidate based on the position
 and size of all visible clients.
 
+
+![focusdir.gif](dwm/focusdir/focusdir.gif)
+
+
 ## Features
 * focus on the next client in any direction (up, down, left, right)
 * focus wraps around within the same monitor (as opposed to focus drifting to an adjacent monitor)
