@@ -48,7 +48,7 @@ NB: in general all positions are restricted to the current monitor, unless absol
 * `a` - relative height / width
 * `H` - defines height of client, but position can take precedence
 * `h` - defines height relative to client size
-* `W` - defines width of client, but position can take predecence
+* `W` - defines width of client, but position can take precedence
 * `w` - defines width relative to client size
 * `%` - size determined in percentage of the monitor's window area
 * `P` - absolute grid position
