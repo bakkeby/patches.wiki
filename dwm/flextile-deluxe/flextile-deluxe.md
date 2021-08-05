@@ -138,7 +138,9 @@ These simulate the corresponding individual patches of
    entirety of the monitor is not always ideal.)
 
 **master axis** - controls how clients are arranged in the master area
+
 **stack axis** - controls how clients are arranged in the primary stack area
+
 **secondary stack axis** - controls how clients are arranged in the secondary stack area
    * `TOP_TO_BOTTOM` - clients are arranged top to bottom (i.e. rows)
    * `LEFT_TO_RIGHT` - clients are arranged left to right (i.e. columns)
