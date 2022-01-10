@@ -9,7 +9,7 @@ This can either be used when resizing (and repositioning) a client window or whe
 window.
 
 As the riodraw shares a lot of the same code as the
-[swallow](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-6.2.diff) patch this comes
+[swallow](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-6.3.diff) patch this comes
 in a few variants - standalone, on top of swallow, full patch including both riodraw and swallow,
 and one that does no PID matching (i.e. the next window managed is assumed to be the one that was
 spawned via riospawn).
@@ -83,7 +83,7 @@ Resizing clients:
 ![rioresize.gif](dwm/riodraw/rioresize.gif)
 
 ## Download
-* [dwm-swallow-riodraw-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.2.diff)
-* [dwm-swallow-riodraw-6.2_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.2_full.diff)
-* [dwm-riodraw-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-6.2.diff)
-* [dwm-riodraw-nopidmatching-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-nopidmatching-6.2.diff)
+* [dwm-swallow-riodraw-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.3.diff)
+* [dwm-swallow-riodraw-6.3_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.3_full.diff)
+* [dwm-riodraw-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-6.3.diff)
+* [dwm-riodraw-nopidmatching-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-nopidmatching-6.3.diff)

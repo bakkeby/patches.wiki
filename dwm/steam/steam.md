@@ -6,4 +6,4 @@ This patch works around this age-old issue by ignoring the x and y co-ordinates 
 ConfigureNotify requests relating to Steam windows.
 
 ## Download
-* [dwm-steam-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-steam-6.2.diff)
+* [dwm-steam-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-steam-6.3.diff)

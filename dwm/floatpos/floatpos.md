@@ -237,4 +237,4 @@ The above example rules are meant for testing purposes and can be triggered by r
 
 
 ## Download
-* [dwm-floatpos-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-floatpos-6.2.diff)
+* [dwm-floatpos-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-floatpos-6.3.diff)

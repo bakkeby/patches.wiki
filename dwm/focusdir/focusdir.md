@@ -17,4 +17,4 @@ and size of all visible clients.
 * focus restricted to floating or tiled windows only (depending on the state of the currently focused client)
 
 ## Download
-* [dwm-focusdir-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-focusdir-6.2.diff)
+* [dwm-focusdir-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-focusdir-6.3.diff)

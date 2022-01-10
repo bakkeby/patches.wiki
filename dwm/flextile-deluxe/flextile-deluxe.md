@@ -242,4 +242,4 @@ the layout (split).
 The remaining upper six bytes is `000011` (decimal 3), indicating SPLIT_CENTERED_VERTICAL.
 
 ## Download
-* [dwm-pertag-flextile_deluxe-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-flextile_deluxe-6.2.diff)
+* [dwm-pertag-flextile_deluxe-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-flextile_deluxe-6.3.diff)

@@ -16,4 +16,4 @@ shortcuts.
 * [fullscreen-compilation](https://github.com/bakkeby/patches/wiki/fullscreen-compilation)
 
 ## Download
-* [dwm-fakefullscreenclient-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fakefullscreenclient-6.2.diff)
+* [dwm-fakefullscreenclient-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fakefullscreenclient-6.3.diff)

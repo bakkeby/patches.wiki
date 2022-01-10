@@ -17,4 +17,4 @@ and dragging with the mouse.
 ![dragcfact.gif](dwm/dragcfact/dragcfact.gif)
 
 ## Download
-* [dwm-cfacts-dragcfact-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.2.diff)
+* [dwm-cfacts-dragcfact-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.3.diff)

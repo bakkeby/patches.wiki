@@ -12,4 +12,4 @@ It should be noted that _some_ clients, e.g. alacritty, do not handle this well.
 * [fullscreen-compilation](https://github.com/bakkeby/patches/wiki/fullscreen-compilation)
 
 ## Download
-* [dwm-tagmonfixfs-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagmonfixfs-6.2.diff)
+* [dwm-tagmonfixfs-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagmonfixfs-6.3.diff)

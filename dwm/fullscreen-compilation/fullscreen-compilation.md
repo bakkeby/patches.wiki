@@ -23,10 +23,10 @@ This incorporates, and expands on, the following patches:
    - [losefullscreen](https://github.com/bakkeby/patches/wiki/losefullscreen)
 
 ## Download
-* [dwm-fullscreen-compilation-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-6.2.diff)
+* [dwm-fullscreen-compilation-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-6.3.diff)
 
 ### Complementary patches
-* [dwm-fullscreen-compilation-tagallmon-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-tagallmon-6.2.diff)
-* [dwm-fullscreen-compilation-tagswapmon-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-tagswapmon-6.2.diff)
-* [dwm-fullscreen-compilation-noborder-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-noborder-6.2.diff)
-* [dwm-fullscreen-compilation-rule-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-rule-6.2.diff)
+* [dwm-fullscreen-compilation-tagallmon-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-tagallmon-6.3.diff)
+* [dwm-fullscreen-compilation-tagswapmon-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-tagswapmon-6.3.diff)
+* [dwm-fullscreen-compilation-noborder-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-noborder-6.3.diff)
+* [dwm-fullscreen-compilation-rule-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-fullscreen-compilation-rule-6.3.diff)

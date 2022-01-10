@@ -19,4 +19,4 @@ Also see the [switchtotag](https://dwm.suckless.org/patches/switchtotag/) patch.
 (* except if the client has been moved between tags or to another monitor)
 
 ## Download
-* [dwm-switchtag-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-switchtag-6.2.diff)
+* [dwm-switchtag-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-switchtag-6.3.diff)

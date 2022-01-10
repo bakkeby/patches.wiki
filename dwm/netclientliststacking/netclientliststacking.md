@@ -11,4 +11,4 @@ This patch adds support for the \_NET\_CLIENT\_LIST\_STACKING atom for the appli
 it.
 
 ## Download
-* [dwm-netclientliststacking-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-netclientliststacking-6.2.diff)
+* [dwm-netclientliststacking-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-netclientliststacking-6.3.diff)

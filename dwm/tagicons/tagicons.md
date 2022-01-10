@@ -2,7 +2,7 @@ This patch aims to combine and expand on the following patches:
 * [alternativetags](https://dwm.suckless.org/patches/alternativetags/)
 * [alttagsdecoration](https://dwm.suckless.org/patches/alttagsdecoration/)
 * [hide vacant tags](https://dwm.suckless.org/patches/hide_vacant_tags/)
-* [monitortags](https://github.com/bakkeby/patches/blob/master/dwm/dwm-monitortags-6.2.diff)
+* [monitortags](https://github.com/bakkeby/patches/blob/master/dwm/dwm-monitortags-6.3.diff)
 
 Depending on your needs some configuration of tags will be required after patching. As such
 keybindings for related functions are commented out by default in the patch. It is up to you
@@ -21,7 +21,7 @@ primarily used to differentiate between different icons per monitor.
 ## Configuration
 
 By default the patch comes with this setup which simply replicates the 1 through 9 tags that what
-comes with a bare dwm 6.2 build.
+comes with a bare dwm 6.3 build.
 
 ```c
 static char *tagicons[][NUMTAGS] = {
@@ -266,4 +266,4 @@ with
 ```
 
 ## Download
-* [dwm-tagicons-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-6.2.diff)
+* [dwm-tagicons-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-6.3.diff)

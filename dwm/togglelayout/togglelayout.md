@@ -7,5 +7,5 @@ toggle back to what it was previously. The default behaviour in dwm forces you t
 
 
 ## Download
-* [dwm-togglelayout-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-togglelayout-6.2.diff)
-* [dwm-pertag-togglelayout-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-togglelayout-6.2.diff)
+* [dwm-togglelayout-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-togglelayout-6.3.diff)
+* [dwm-pertag-togglelayout-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-togglelayout-6.3.diff)

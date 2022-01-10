@@ -20,4 +20,4 @@ or distraction free modes in various editors.
 * [fullscreen-compilation](https://github.com/bakkeby/patches/wiki/fullscreen-compilation)
 
 ## Download
-* [togglefullscreen](https://github.com/bakkeby/patches/blob/master/dwm/dwm-togglefullscreen-6.2.diff)
+* [togglefullscreen](https://github.com/bakkeby/patches/blob/master/dwm/dwm-togglefullscreen-6.3.diff)

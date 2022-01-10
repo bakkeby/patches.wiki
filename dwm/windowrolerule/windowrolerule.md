@@ -5,4 +5,4 @@ This patch adds the role field to the rule configuration so that one can differe
 say, Firefox "browser" vs "Preferences" vs "Manager" or Google-chrome "browser" vs "pop-up".
 
 ## Download
-* [dwm-windowrolerule-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-windowrolerule-6.2.diff)
+* [dwm-windowrolerule-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-windowrolerule-6.3.diff)

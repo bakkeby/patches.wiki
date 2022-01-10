@@ -20,4 +20,4 @@ to any of the corners.
 ![resizepoint.gif](dwm/resizepoint/resizepoint.gif)
 
 ## Download
-* [dwm-resizepoint-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-resizepoint-6.2.diff)
+* [dwm-resizepoint-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-resizepoint-6.3.diff)
