@@ -37,6 +37,7 @@
   dmenu
     <ul>
       <li><a href="alpha">alpha</a></li>
+      <li><a href="barpadding">barpadding</a></li>
     </ul>
   st
     <ul>
