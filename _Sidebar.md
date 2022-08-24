@@ -42,6 +42,7 @@
   st
     <ul>
       <li><a href="defaultcursor">default cursor</a></li>
+      <li><a href="no_window_decorations">no window decorations</a></li>
     </ul>
 </li>
 </ul>
