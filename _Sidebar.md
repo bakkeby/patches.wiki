@@ -2,6 +2,7 @@
   <li>
     dwm
     <ul>
+      <li><a href="banish">banish</a></li>
       <li><a href="barmodules">barmodules</a></li>
       <li><a href="dragmfact">dragmfact</a></li>
       <li><a href="dragcfact">dragcfact</a></li>
