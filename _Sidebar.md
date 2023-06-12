@@ -13,6 +13,7 @@
       <li><a href="fullscreen-compilation">fullscreen-compilation</a></li>
       <li><a href="lock masks">lock masks</a></li>
       <li><a href="losefullscreen">losefullscreen</a></li>
+      <li><a href="masterstacker">masterstacker</a></li>
       <li><a href="monitorrules">monitorrules</a></li>
       <li><a href="netclientliststacking">netclientliststacking</a></li>
       <li><a href="placedir">placedir</a></li>
