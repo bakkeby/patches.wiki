@@ -28,4 +28,4 @@ The alternative in this case would be to explicitly set the cursor back to what 
 it to be (underline, bar) in the vim configuration.
 
 ## Download
-* [st-default_cursor-0.8.4-20210328-46b02f.diff](https://github.com/bakkeby/patches/blob/master/st/st-default_cursor-0.8.4-20210328-46b02f.diff)
+* [st-default_cursor-0.9-20230207-211964d.diff](https://github.com/bakkeby/patches/blob/master/st/st-default_cursor-0.9-20230207-211964d.diff)
