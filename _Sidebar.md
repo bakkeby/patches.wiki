@@ -11,6 +11,7 @@
       <li><a href="floatpos">floatpos</a></li>
       <li><a href="focusdir">focusdir</a></li>
       <li><a href="focusedontop">focusedontop</a></li>
+      <li><a href="focusfollowmouse">focusfollowmouse</a></li>
       <li><a href="fullscreen-compilation">fullscreen-compilation</a></li>
       <li><a href="lock masks">lock masks</a></li>
       <li><a href="losefullscreen">losefullscreen</a></li>
