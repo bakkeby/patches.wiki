@@ -32,6 +32,6 @@ As such the value of the unmanged rule plays a part:
    * **3** - the window is left as-is (neither lowered nor raised)
 
 ## Download
-* [dwm-unmanaged-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-unmanaged-6.3.diff)
+* [dwm-unmanaged-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-unmanaged-6.4.diff)
 * [dwm-desktop_icons-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-desktop_icons-6.3.diff) (alternative example for desktop window types)
 
