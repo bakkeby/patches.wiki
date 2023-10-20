@@ -37,6 +37,7 @@
       <li><a href="togglelayout">togglelayout</a></li>
       <li><a href="toggletag">toggletag</a></li>
       <li><a href="unmanaged">unmanaged</a></li>
+      <li><a href="vanitygaps">vanitygaps</a></li>
       <li><a href="windowrolerule">windowrolerule</a></li>
     </ul>
   dmenu
