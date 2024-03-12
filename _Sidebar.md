@@ -49,6 +49,7 @@
     <ul>
       <li><a href="anysize-simple">anysize-simple</a></li>
       <li><a href="defaultcursor">default cursor</a></li>
+      <li><a href="netwmicon">netwmicon (farbfeld variant)</a></li>
       <li><a href="no_window_decorations">no window decorations</a></li>
     </ul>
 </li>
