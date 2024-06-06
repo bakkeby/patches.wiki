@@ -4,4 +4,5 @@ something like this would be to have dmenu spawn on top of the bar in dwm when t
 is used.
 
 ## Download
-* [dmenu-barpadding-5.0_20210725_523aa08.diff](https://github.com/bakkeby/patches/blob/master/dmenu/dmenu-barpadding-5.0_20210725_523aa08.diff)
+* [dmenu-barpadding-5.3.diff](https://github.com/bakkeby/patches/blob/master/dmenu/dmenu-barpadding-5.3.diff)
+
