@@ -29,4 +29,5 @@ functions if the selected client is not marked.
 ----
 
 ## Download
+* [dwm-mark-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-mark-6.5.diff)
 * [dwm-mark-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-mark-6.4.diff)

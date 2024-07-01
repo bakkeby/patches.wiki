@@ -11,6 +11,9 @@ is changed to tag 7 and then followed by MOD+4 to move to tag 4, then tags 1, 3 
 instead of tag 4 alone.
 
 ## Download
+* [dwm-toggletag-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-toggletag-6.5.diff)
 * [dwm-toggletag-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-toggletag-6.3.diff)
+* [dwm-toggletag-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-toggletag-6.2.diff)
+* [dwm-toggletag-anytag-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-toggletag-anytag-6.5.diff)
 * [dwm-toggletag-anytag-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-toggletag-anytag-6.3.diff)
-
+* [dwm-toggletag-anytag-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-toggletag-anytag-6.2.diff)

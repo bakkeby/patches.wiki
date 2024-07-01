@@ -25,4 +25,5 @@ The modifier for Num Lock is usually `Mod2Mask`, but check with xmodmap
 to be sure.
 
 ## Download
+* [dwm-lock_masks-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-lock_masks-6.5.diff)
 * [dwm-lock_masks-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-lock_masks-6.4.diff)

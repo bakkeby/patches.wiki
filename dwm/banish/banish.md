@@ -30,4 +30,9 @@ the cursor is hidden, and it is fairly straightforward to integrate the
 client when shown.
 
 ## Download
+* [dwm-banish-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-banish-6.5.diff)
+* [dwm-banish-cursorwarp-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-banish-cursorwarp-6.5.diff)
+* [dwm-banish-cursorwarp-6.5_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-banish-cursorwarp-6.5_full.diff)
 * [dwm-banish-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-banish-6.4.diff)
+* [dwm-banish-cursorwarp-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-banish-cursorwarp-6.4.diff)
+* [dwm-banish-cursorwarp-6.4_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-banish-cursorwarp-6.4_full.diff)

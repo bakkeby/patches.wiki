@@ -63,4 +63,6 @@ processes can be swallowed.
 ![swallow.gif](dwm/swallow/swallow.gif)
 
 ## Download
+* [dwm-swallow-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-6.5.diff)
 * [dwm-swallow-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-6.3.diff)
+* [dwm-swallow-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-6.2.diff)

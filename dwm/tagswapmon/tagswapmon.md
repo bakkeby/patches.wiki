@@ -4,4 +4,6 @@ This is a simple patch that allow for all visible clients on one monitor to swap
 visible clients on another monitor.
 
 ## Download
+* [dwm-tagswapmon-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagswapmon-6.5.diff)
 * [dwm-tagswapmon-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagswapmon-6.3.diff)
+* [dwm-tagswapmon-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagswapmon-6.2.diff)

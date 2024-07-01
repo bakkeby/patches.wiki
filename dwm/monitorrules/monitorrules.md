@@ -76,5 +76,12 @@ were found. Logically, as values of `-1` default to the corresponding variables 
 is redundant and can be removed.
 
 ## Download
+* [dwm-pertag-monitorrules-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-monitorrules-6.5.diff)
+* [dwm-pertag-monitorrules-6.5_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-monitorrules-6.5_full.diff)
 * [dwm-pertag-monitorrules-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-monitorrules-6.3.diff)
+* [dwm-pertag-monitorrules-6.3_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-monitorrules-6.3_full.diff)
+* [dwm-pertag-monitorrules-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-monitorrules-6.2.diff)
+* [dwm-pertag-monitorrules-6.2_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-pertag-monitorrules-6.2_full.diff)
+* [dwm-monitorrules-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-monitorrules-6.5.diff)
 * [dwm-monitorrules-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-monitorrules-6.3.diff)
+* [dwm-monitorrules-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-monitorrules-6.2.diff)

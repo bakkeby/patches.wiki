@@ -5,4 +5,6 @@ This is a simple patch that allow for all visible clients on one monitor to be s
 Also see the [tagall](https://dwm.suckless.org/patches/tagall/) patch.
 
 ## Download
+* [dwm-tagallmon-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagallmon-6.5.diff)
 * [dwm-tagallmon-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagallmon-6.3.diff)
+* [dwm-tagallmon-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagallmon-6.2.diff)

@@ -123,4 +123,5 @@ For example:
 ----
 
 ## Download
+* [dwm-masterstacker-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-masterstacker-6.5.diff)
 * [dwm-masterstacker-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-masterstacker-6.4.diff)

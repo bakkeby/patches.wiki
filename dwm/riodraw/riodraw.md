@@ -83,7 +83,11 @@ Resizing clients:
 ![rioresize.gif](dwm/riodraw/rioresize.gif)
 
 ## Download
+* [dwm-swallow-riodraw-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.5.diff)
+* [dwm-swallow-riodraw-6.5_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.5_full.diff)
 * [dwm-swallow-riodraw-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.3.diff)
 * [dwm-swallow-riodraw-6.3_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-swallow-riodraw-6.3_full.diff)
+* [dwm-riodraw-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-6.5.diff)
 * [dwm-riodraw-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-6.3.diff)
-* [dwm-riodraw-nopidmatching-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw-nopidmatching-6.3.diff)
+* [dwm-riodraw_nopidmatching-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw_nopidmatching-6.5.diff)
+* [dwm-riodraw_nopidmatching-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-riodraw_nopidmatching-6.3.diff)

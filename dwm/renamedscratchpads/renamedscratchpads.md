@@ -36,6 +36,9 @@ scratchpads in-place wherever they are positioned.
 
 
 ## Download
+* [dwm-renamedscratchpads-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads-6.5.diff)
+* [dwm-renamedscratchpads_static-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads_static-6.5.diff)
+* [dwm-renamedscratchpads_noscheme-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads_noscheme-6.5.diff)
 * [dwm-renamedscratchpads-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads-6.3.diff)
-* [dwm-renamedscratchpads-static-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads-static-6.3.diff)
-* [dwm-renamedscratchpads-noscheme-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads-noscheme-6.3.diff)
+* [dwm-renamedscratchpads_static-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads_static-6.3.diff)
+* [dwm-renamedscratchpads_noscheme-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads_noscheme-6.3.diff)
