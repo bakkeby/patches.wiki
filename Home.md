@@ -6,4 +6,6 @@ One good example of this is the [dragmfact](https://github.com/bakkeby/patches/b
 
 For cases where one patch changes another, e.g. adding additional fields on top of pertag, individual patches should exist as far as feasible.
 
-For an overview you may also want to check out this [map of dwm patches](https://coggle.it/diagram/X9IiSSM6PTWOM9Wz/t/dwm-patches).
+For an overview you may also want to check out:
+   - [map of dwm patches](https://coggle.it/diagram/X9IiSSM6PTWOM9Wz/t/dwm-patches)
+   - [map of dmenu patches](https://coggle.it/diagram/YjT2DD6jBM9dayf3/t/dmenu-patches)
