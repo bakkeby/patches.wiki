@@ -45,6 +45,60 @@ set to 0 then floating windows will not be swallowed. Effectively this means tha
 set to 0 then this overrides the `noswallow` client rule (like as if this is set to 1 for all
 floating windows).
 
+By default the terminal window will inherit the fullscreen property of the graphical window when
+unswallowed. This can be disabled by setting the `swterminheritfs` option in `config.h` to 0.
+
+## Fullscreen compatibility
+
+In general the window swallowing functionality should be intuitive with the floating, tiled and
+fullscreen states seamlessly transitioning between clients on swallow and unswallow giving the
+illusion that it is the same window.
+
+As such there is no need to pay attention to the below, but if there should be any doubt about what
+the expected behaviour is in certain scenarios then the below tables should cover it.
+
+Expected behaviour with config `swterminheritfs = 1` (default).
+
+| Terminal before       | Swallowing window     | >> | State at unswallow    | Terminal after        |
+| ----------------------| --------------------- | -- | --------------------- | --------------------- |
+| Tiled                 | Tiled                 | >> | Tiled                 | Tiled                 |
+| Tiled                 | Tiled                 | >> | Floating (x y w h)    | Floating (x y w h)    |
+| Tiled                 | Tiled                 | >> | Fullscreen (tiled)    | Fullscreen (tiled)    |
+| Tiled                 | Tiled                 | >> | Fullscreen (floating) | Fullscreen (floating) |
+| Floating (x y w h)    | Floating (x y w h)    | >> | Tiled                 | Tiled                 |
+| Floating (x y w h)    | Floating (x y w h)    | >> | Floating (a b c d)    | Floating (a b c d)    |
+| Floating (x y w h)    | Floating (x y w h)    | >> | Fullscreen (tiled)    | Fullscreen (tiled)    |
+| Floating (x y w h)    | Floating (x y w h)    | >> | Fullscreen (floating) | Fullscreen (floating) |
+| Fullscreen (tiled)    | Fullscreen (tiled)    | >> | Tiled                 | Tiled                 |
+| Fullscreen (tiled)    | Fullscreen (tiled)    | >> | Floating (x y w h)    | Floating (x y w h)    |
+| Fullscreen (tiled)    | Fullscreen (tiled)    | >> | Fullscreen (tiled)    | Fullscreen (tiled)    |
+| Fullscreen (tiled)    | Fullscreen (tiled)    | >> | Fullscreen (floating) | Fullscreen (floating) |
+| Fullscreen (floating) | Fullscreen (floating) | >> | Tiled                 | Tiled                 |
+| Fullscreen (floating) | Fullscreen (floating) | >> | Floating (x y w h)    | Floating (x y w h)    |
+| Fullscreen (floating) | Fullscreen (floating) | >> | Fullscreen (tiled)    | Fullscreen (tiled)    |
+| Fullscreen (floating) | Fullscreen (floating) | >> | Fullscreen (floating) | Fullscreen (floating) |
+
+Expected behaviour with config `swterminheritfs = 0`.
+
+| Terminal before       | Swallowing window     | >> | State at unswallow    | Terminal after        |
+| ----------------------| --------------------- | -- | --------------------- | --------------------- |
+| Tiled                 | Tiled                 | >> | Tiled                 | Tiled                 |
+| Tiled                 | Tiled                 | >> | Floating (x y w h)    | Floating (x y w h)    |
+| Tiled                 | Tiled                 | >> | Fullscreen (tiled)    | ***Tiled***             |
+| Tiled                 | Tiled                 | >> | Fullscreen (floating) | ***Floating (x y w h)*** |
+| Floating (x y w h)    | Floating (x y w h)    | >> | Tiled                 | Tiled                 |
+| Floating (x y w h)    | Floating (x y w h)    | >> | Floating (a b c d)    | Floating (a b c d)    |
+| Floating (x y w h)    | Floating (x y w h)    | >> | Fullscreen (tiled)    | ***Tiled***             |
+| Floating (x y w h)    | Floating (x y w h)    | >> | Fullscreen (floating) | ***Floating (x y w h)*** |
+| Fullscreen (tiled)    | Fullscreen (tiled)    | >> | Tiled                 | Tiled                 |
+| Fullscreen (tiled)    | Fullscreen (tiled)    | >> | Floating (x y w h)    | Floating (x y w h)    |
+| Fullscreen (tiled)    | Fullscreen (tiled)    | >> | Fullscreen (tiled)    | Fullscreen (tiled)    |
+| Fullscreen (tiled)    | Fullscreen (tiled)    | >> | Fullscreen (floating) | Fullscreen (floating) |
+| Fullscreen (floating) | Fullscreen (floating) | >> | Tiled                 | Tiled                 |
+| Fullscreen (floating) | Fullscreen (floating) | >> | Floating (x y w h)    | Floating (x y w h)    |
+| Fullscreen (floating) | Fullscreen (floating) | >> | Fullscreen (tiled)    | Fullscreen (tiled)    |
+| Fullscreen (floating) | Fullscreen (floating) | >> | Fullscreen (floating) | Fullscreen (floating) |
+
 ## Dependencies
 * libxcb
 * Xlib-libxcb
