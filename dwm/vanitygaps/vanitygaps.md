@@ -48,10 +48,13 @@ Consider trimming these down to what you actually use.
 NB: You may also want to disable `resizehints` to get even gaps.
 
 ## Download
+* [dwm-vanitygaps-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-vanitygaps-6.6.diff)
 * [dwm-vanitygaps-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-vanitygaps-6.5.diff)
 * [dwm-vanitygaps-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-vanitygaps-6.4.diff)
 * [dwm-vanitygaps-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-vanitygaps-6.3.diff)
 * [dwm-vanitygaps-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-vanitygaps-6.2.diff)
+* [dwm-cfacts-vanitygaps-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-vanitygaps-6.6.diff)
+* [dwm-cfacts-vanitygaps-6.6_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-vanitygaps-6.6_full.diff)
 * [dwm-cfacts-vanitygaps-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-vanitygaps-6.5.diff)
 * [dwm-cfacts-vanitygaps-6.5_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-vanitygaps-6.5_full.diff)
 * [dwm-cfacts-vanitygaps-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-vanitygaps-6.4.diff)

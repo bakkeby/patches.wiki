@@ -266,9 +266,12 @@ with
 ```
 
 ## Download
+* [dwm-tagicons-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-6.6.diff)
 * [dwm-tagicons-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-6.5.diff)
 * [dwm-tagicons-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-6.3.diff)
 * [dwm-tagicons-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-6.2.diff)
+* [dwm-tagicons-selected-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-selected-6.6.diff)
+* [dwm-tagicons-selected-6.6_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-selected-6.6_full.diff)
 * [dwm-tagicons-selected-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-selected-6.5.diff)
 * [dwm-tagicons-selected-6.5_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-selected-6.5_full.diff)
 * [dwm-tagicons-selected-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-tagicons-selected-6.3.diff)

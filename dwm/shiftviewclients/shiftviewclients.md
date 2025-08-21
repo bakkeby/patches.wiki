@@ -5,6 +5,7 @@ patch adds keybindings for left and right circular shift through tags.
 This patch is a variant of the shiftview patch which skips tags that have no clients.
 
 ## Download
+* [dwm-shiftviewclients-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-shiftviewclients-6.6.diff)
 * [dwm-shiftviewclients-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-shiftviewclients-6.5.diff)
 * [dwm-shiftviewclients-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-shiftviewclients-6.3.diff)
 * [dwm-shiftviewclients-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-shiftviewclients-6.2.diff)

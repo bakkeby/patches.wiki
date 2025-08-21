@@ -34,8 +34,10 @@ scratchpads.
 The renamedscratchpads-static variant of this patch is a simplified version that just toggles the
 scratchpads in-place wherever they are positioned.
 
-
 ## Download
+* [dwm-renamedscratchpads-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads-6.6.diff)
+* [dwm-renamedscratchpads_static-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads_static-6.6.diff)
+* [dwm-renamedscratchpads_noscheme-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads_noscheme-6.6.diff)
 * [dwm-renamedscratchpads-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads-6.5.diff)
 * [dwm-renamedscratchpads_static-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads_static-6.5.diff)
 * [dwm-renamedscratchpads_noscheme-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-renamedscratchpads_noscheme-6.5.diff)

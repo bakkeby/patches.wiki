@@ -32,10 +32,12 @@ As such the value of the unmanged rule plays a part:
    * **3** - the window is left as-is (neither lowered nor raised)
 
 ## Download
+* [dwm-unmanaged-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-unmanaged-6.6.diff)
 * [dwm-unmanaged-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-unmanaged-6.5.diff)
 * [dwm-unmanaged-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-unmanaged-6.4.diff)
 * [dwm-unmanaged-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-unmanaged-6.3.diff)
 * [dwm-unmanaged-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-unmanaged-6.2.diff)
-* [dwm-desktop_icons-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-desktop_icons-6.5.diff) (alternative example for desktop window types)
+* [dwm-desktop_icons-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-desktop_icons-6.6.diff) (alternative example for desktop window types)
+* [dwm-desktop_icons-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-desktop_icons-6.5.diff)
 * [dwm-desktop_icons-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-desktop_icons-6.3.diff)
 * [dwm-desktop_icons-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-desktop_icons-6.2.diff)

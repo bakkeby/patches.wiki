@@ -15,6 +15,7 @@ and size of all visible clients.
 * restricted to tiled windows only
 
 ## Download
+* [dwm-placedir-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-placedir-6.6.diff)
 * [dwm-placedir-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-placedir-6.5.diff)
 * [dwm-placedir-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-placedir-6.3.diff)
 * [dwm-placedir-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-placedir-6.2.diff)

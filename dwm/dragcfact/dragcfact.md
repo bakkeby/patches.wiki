@@ -17,6 +17,8 @@ and dragging with the mouse.
 ![dragcfact.gif](dwm/dragcfact/dragcfact.gif)
 
 ## Download
+* [dwm-cfacts-dragcfact-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.6.diff)
+* [dwm-cfacts-dragcfact-6.6_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.6_full.diff)
 * [dwm-cfacts-dragcfact-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.5.diff)
 * [dwm-cfacts-dragcfact-6.5_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.5_full.diff)
 * [dwm-cfacts-dragcfact-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.4.diff)
@@ -25,3 +27,9 @@ and dragging with the mouse.
 * [dwm-cfacts-dragcfact-6.3_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.3_full.diff)
 * [dwm-cfacts-dragcfact-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.2.diff)
 * [dwm-cfacts-dragcfact-6.2_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragcfact-6.2_full.diff)
+
+There is also a patch `dragfact` that combines `dragcfact` and `dragmfact`, and also has an option
+to resize if the window is floating.
+
+* [dwm-cfacts-dragfact-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragfact-6.6.diff)
+* [dwm-cfacts-dragfact-6.6_full.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-cfacts-dragfact-6.6_full.diff)

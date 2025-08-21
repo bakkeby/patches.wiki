@@ -21,5 +21,6 @@ Similarly to the [warp](https://dwm.suckless.org/patches/warp/) patch if the use
 rest on the bar then dwm will fall back to selecting the window that last had focus as normal.
 
 ## Download
+* [dwm-focusfollowmouse-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-focusfollowmouse-6.6.diff)
 * [dwm-focusfollowmouse-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-focusfollowmouse-6.5.diff)
 * [dwm-focusfollowmouse-6.4.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-focusfollowmouse-6.4.diff)

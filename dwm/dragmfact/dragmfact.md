@@ -26,6 +26,7 @@ This version of the dragmfact patch improves on all of the above.
 ![dragmfact.gif](dwm/dragmfact/dragmfact.gif)
 
 ## Download
+* [dwm-dragmfact-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-dragmfact-6.6.diff)
 * [dwm-dragmfact-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-dragmfact-6.5.diff)
 * [dwm-dragmfact-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-dragmfact-6.3.diff)
 * [dwm-dragmfact-6.2.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-dragmfact-6.2.diff)

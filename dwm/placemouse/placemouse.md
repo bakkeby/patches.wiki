@@ -62,5 +62,6 @@ It was implemented like this to make the behaviour more intuitive while at the s
 layout agnostic (i.e. not needing to know whether clients are tiled horizontally or vertically).
 
 ## Download
+* [dwm-placemouse-6.6.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-placemouse-6.6.diff)
 * [dwm-placemouse-6.5.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-placemouse-6.5.diff)
 * [dwm-placemouse-6.3.diff](https://github.com/bakkeby/patches/blob/master/dwm/dwm-placemouse-6.3.diff)
