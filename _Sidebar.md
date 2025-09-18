@@ -40,6 +40,7 @@
       <li><a href="unmanaged">unmanaged</a></li>
       <li><a href="vanitygaps">vanitygaps</a></li>
       <li><a href="windowrolerule">windowrolerule</a></li>
+      <li><a href="winicon">winicon</a></li>
     </ul>
   dmenu
     <ul>
