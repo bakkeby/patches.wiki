@@ -28,6 +28,7 @@
       <li><a href="riodraw">riodraw</a></li>
       <li><a href="sendmon keepfocus">sendmon keepfocus</a></li>
       <li><a href="shiftviewclients">shiftviewclients</a></li>
+      <li><a href="statuscmd">statuscmd</a></li>
       <li><a href="steam">steam</a></li>
       <li><a href="swallow">swallow</a></li>
       <li><a href="switchtag">switchtag</a></li>
